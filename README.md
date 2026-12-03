@@ -13,4 +13,4 @@ I like teaching what I learn: 70+ tutorials on YouTube (Late Night Coders, React
 
 **What I work with:** Claude and OpenAI APIs, Claude Code, Codex and Cursor, agents and tool use, MCP, RAG, evals and tracing, TypeScript, Python, Next.js, Postgres/Supabase.
 
-[LinkedIn](https://www.linkedin.com/in/akbarbakhshi) · [Website](https://www.akbarbakhshi.com)
+[LinkedIn](https://www.linkedin.com/in/akbarbakhshi)
