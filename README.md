@@ -1,23 +1,16 @@
-### Hi there 👋
-My name is Akbar Bakhshi and I am a self-taught web and mobile developer based in the USA.
+### Hi, I'm Akbar 👋
 
-I got into web development in 2018 and finally switched from a Civil Engineering career to a full-time Web developer job in early 2022.
+I build things with AI, code & intent.
 
-I love helping others like me who are transitioning into tech. That's why I have created two YouTube channles. If you are interested in Web and mobile development libraries, subscribe to my channel <a href='https://www.youtube.com/channel/UCXTWhQiuHKOWV7HZJEInaNQ' aria-label='React Native Journey YouTube channel' target="_blank">here</a>. 
+By day I lead a data and AI engineering team, working with public agencies and internal teams to turn messy problems into software people actually use. On my own time I build AI products end to end:
 
-Don't forget to follow me on <a href='https://twitter.com/AkBakhshi' aria-label='Akbar bakhshi Twitter' target="_blank">Twitter</a> for tips and tricks related to web development and switching careers to tech.
+- **[StridePlot](https://github.com/AkbarBakhshi/StridePlot)** ([strideplot.com](https://strideplot.com)): describe a run in plain English and get routes on real streets. Claude Haiku parses the request with strict tool use, a self-hosted GraphHopper builds the routes, and an MCP server lets Claude Code plan runs.
+- **ConvoAnchor:** a Chrome extension for saving and jumping back to the useful parts of long AI chats in ChatGPT, Claude and Gemini.
+- **Manual Me:** what my Claude Code work would have taken by hand, built from Claude Code's own session logs.
+- **A staff-scheduling app** with an AI copilot for a local veterinary clinic.
 
-<!--
-**AkbarBakhshi/AkbarBakhshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like teaching what I learn: 70+ tutorials on YouTube (Late Night Coders, React (Native) Journey, Data2Web).
 
-Here are some ideas to get you started:
+**What I work with:** Claude and OpenAI APIs, Claude Code, Codex and Cursor, agents and tool use, MCP, RAG, evals and tracing, TypeScript, Python, Next.js, Postgres/Supabase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/akbarbakhshi) · [Website](https://www.akbarbakhshi.com)
